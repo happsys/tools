@@ -78,6 +78,12 @@ export const data = [
     category: "Others",
   },
   {
+    siteName: "Altworthy MCP",
+    siteURL: "https://altworthy.com/agents",
+    siteDesc: "Find alternatives to Big Tech apps and compare ownership, prices and licenses from your AI assistant.",
+    category: "Others",
+  },
+  {
     siteName: "Coolors",
     siteURL: "https://coolors.co",
     siteDesc: "Color Palettes Generator for Designers and Artists",
